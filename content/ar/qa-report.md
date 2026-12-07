@@ -1,0 +1,89 @@
+# Source QA — bahar-al-anvar (ar)
+
+**Verdict:** source QA clean
+
+| metric | value |
+|---|---|
+| chapters | 1545 |
+| blocks | 453363 |
+| source → extracted chars | 86,740,468 → 86,745,951 (-0.006% lost) |
+| print page markers | 44836 |
+| footnote refs / bodies | 137724 / 137428 |
+
+## Blocking (0)
+
+- none
+
+## Warnings (68)
+
+- duplicate chapter title x37: اشارة
+- duplicate chapter title x97: رموز الكتاب
+- duplicate chapter title x111: تعريف مرکز
+- duplicate chapter title x110: هوية الكتاب
+- duplicate chapter title x21: فهرست ما فی هذا الجزء
+- duplicate chapter title x2: أبواب الصفات
+- duplicate chapter title x2: أبواب أسمائه تعالی و حقائقها و صفاتها و معانیها
+- duplicate chapter title x2: أبواب العدل
+- duplicate chapter title x2: أبواب المعاد و ما یتبعه و یتعلق به
+- duplicate chapter title x2: تتمة أبواب المعاد و ما یتبعه و یتعلق به
+- duplicate chapter title x2: (رموز الكتاب)
+- duplicate chapter title x44: كلمة المصحّح
+- duplicate chapter title x14: مراجع التصحیح و التخریج و التعلیق
+- duplicate chapter title x4: تتمة أبواب أحواله صلی اللّٰه علیه و آله من البعثة إلی نزول ا
+- duplicate chapter title x8: مراجع التصحیح و التخریج
+- duplicate chapter title x19: كلمة المحقّق
+- duplicate chapter title x4: فهرست ما فی هذا الجزء من الأبواب
+- duplicate chapter title x2: أبواب سائر فضائلهم و مناقبهم و غرائب شئونهم صلوات اللّٰه علی
+- duplicate chapter title x2: أبواب ولایتهم و حبهم و بغضهم صلوات اللّٰه علیهم
+- duplicate chapter title x2: أبواب الاحتجاجات و الدلائل فی الإمامة
+- duplicate chapter title x58: فهرس ما فی هذا الجزء من الأبواب
+- duplicate chapter title x5: الفهرس
+- duplicate chapter title x2: الفهرست
+- duplicate chapter title x2: فهرس ما فی هذا الجزءمن الأبواب
+- duplicate chapter title x2: تتمة أبواب فضائله و مناقبه صلوات اللّٰه علیه و هی مشحونة بال
+- duplicate chapter title x2: أبواب كرائم خصاله و محاسن أخلاقه و أفعاله صلوات اللّٰه علیه 
+- duplicate chapter title x2: أبواب معجزاته صلوات اللّٰه و سلامه علیه
+- duplicate chapter title x2: أبواب ما یتعلق به و من ینتسب إلیه
+- duplicate chapter title x2: أبواب وفاته صلوات اللّٰه علیه
+- duplicate chapter title x2: أبواب كلیات أحوال العالم و ما یتعلق بالسماویات
+- duplicate chapter title x2: أبواب الأزمنة و أنواعها و سعادتها و نحوستها و سائر أحوالها
+- duplicate chapter title x2: تتمة أبواب الإنسان و الروح و البدن و أجزائه و قواهما و أحوال
+- duplicate chapter title x2: أبواب الحیوان و أصنافها و أحوالها و أحكامها
+- duplicate chapter title x2: أبواب الوحوش و السباع من الدواجن و غیرها
+- duplicate chapter title x2: تتمة أبواب الصید و الذبائح
+- duplicate chapter title x2: أبواب النباتات
+- duplicate chapter title x2: أبواب البقول
+- duplicate chapter title x2: أبواب الحبوب
+- duplicate chapter title x2: أبواب الحلاوات و الحموضات
+- duplicate chapter title x2: أبواب آداب الأكل و لواحقها
+- duplicate chapter title x2: أبواب الإیمان و الإسلام و التشیع و معانیها و فضلها و صفاتها
+- duplicate chapter title x3: تتمة أبواب مكارم الأخلاق
+- duplicate chapter title x3: كلمة المصّحح
+- duplicate chapter title x13: [كلمة المصحّح الأولی]
+- duplicate chapter title x2: فهرس ما فی هذا الجزء
+- duplicate chapter title x2: [كلمة المحقّق]
+- duplicate chapter title x14: كلمة المصحّح [الثانیة]
+- duplicate chapter title x2: كلمة المصحّح الأولی
+- duplicate chapter title x2: أبواب التجارات و البیوع
+- duplicate chapter title x2: أبواب الدین و القرض
+- duplicate chapter title x2: أبواب الوقوف و الصدقات و الهبات
+- duplicate chapter title x2: أبواب النكاح
+- duplicate chapter title x2: أبواب النفقات
+- duplicate chapter title x2: [كلمة الناشر]
+- duplicate chapter title x3: تذكرة [من المصحّح]
+- duplicate chapter title x2: [كلمة المصحّح]
+- duplicate chapter title x2: فهرس ما فی هذا الجزء من الإجازات و الفوائد
+- duplicate chapter title x3: [تتمة باب 2 فی إیراد إجازات علماء أصحابنا]
+- duplicate chapter title x2: فهرس الإجازات
+- duplicate chapter title x2: فهرس الفوائد
+- duplicate chapter title x2: تذكرة
+- duplicate chapter title x2: مقدّمة الناشر
+- duplicate chapter title x3: فهرس هذا الكتاب الذی بین یدیك
+- duplicate chapter title x3: أبواب
+- 4529 paragraph(s) shorter than 12 chars — check for fragments
+- 113 chapter(s) with <=2 blocks
+- back-matter chapter(s), decide keep/mark: فهرست الكتب; فهرست ما في هذا الجزء; تعريف مرکز
+- 268 footnote reference(s) with no body (first: ch-017: ['3'])
+
+---
+Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
