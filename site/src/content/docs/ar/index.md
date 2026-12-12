@@ -6,11 +6,8 @@ hero:
   title: "بحار الأنوار الجامعة لدرر أخبار الأئمة الأطهار المجلد 1"
   tagline: "1545 فصلاً · 44836 صفحة طباعية · 137436 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/bahar-al-anvar/releases/latest/download/bahar-al-anvar-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/bahar-al-anvar/releases/latest/download/bahar-al-anvar-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/bahar-al-anvar/releases/latest/download/bahar-al-anvar-ar-volumes.zip
       icon: download
 ---
 

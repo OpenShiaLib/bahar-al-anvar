@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "محمدباقر بن محمدتقی علامه مجلسی",
-  "volumes": 111
+  "volumes": 111,
+  "exports": "volumes"
 }
