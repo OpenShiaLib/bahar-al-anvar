@@ -5,10 +5,10 @@
 | metric | value |
 |---|---|
 | chapters | 1991 |
-| blocks | 400590 |
+| blocks | 285347 |
 | source → extracted chars | 86,496,745 → 86,744,282 (0.0% lost) |
 | print page markers | 44836 |
-| footnote refs / bodies | 137598 / 132862 |
+| footnote refs / bodies | 137597 / 132862 |
 
 ## Blocking (0)
 
@@ -104,11 +104,11 @@
 - duplicate chapter title x2: الباب الخامس و التسعون دعاء الآبق و الضّالة و الدّابة النّاف
 - duplicate chapter title x3: أبواب
 - duplicate chapter title x2: «أبواب»
-- 2595 paragraph(s) shorter than 12 chars — check for fragments
-- 564 chapter(s) with <=2 blocks
+- 2389 paragraph(s) shorter than 12 chars — check for fragments
+- 565 chapter(s) with <=2 blocks
 - 1 chapter title(s) repeated as the chapter's first paragraph
 - back-matter chapter(s), decide keep/mark: فهرست الكتب; فهرست ما في هذا الجزء; تعريف مرکز
-- 3855 footnote reference(s) with no body (first: ch-011: ['4'])
+- 3854 footnote reference(s) with no body (first: ch-011: ['4'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
