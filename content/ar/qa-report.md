@@ -5,16 +5,16 @@
 | metric | value |
 |---|---|
 | chapters | 1991 |
-| blocks | 400728 |
+| blocks | 400590 |
 | source → extracted chars | 86,496,745 → 86,744,282 (0.0% lost) |
 | print page markers | 44836 |
-| footnote refs / bodies | 137604 / 136042 |
+| footnote refs / bodies | 137598 / 132862 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (95)
+## Warnings (93)
 
 - duplicate chapter title x2: كتاب العقل و العلم و الجهل
 - duplicate chapter title x97: رموز الكتاب
@@ -104,13 +104,11 @@
 - duplicate chapter title x2: الباب الخامس و التسعون دعاء الآبق و الضّالة و الدّابة النّاف
 - duplicate chapter title x3: أبواب
 - duplicate chapter title x2: «أبواب»
-- 1 junk paragraph(s) ('-', 'Unknown', ...)
 - 2595 paragraph(s) shorter than 12 chars — check for fragments
-- 562 chapter(s) with <=2 blocks
-- 3 chapter title(s) repeated as the chapter's first paragraph
+- 564 chapter(s) with <=2 blocks
+- 1 chapter title(s) repeated as the chapter's first paragraph
 - back-matter chapter(s), decide keep/mark: فهرست الكتب; فهرست ما في هذا الجزء; تعريف مرکز
-- 3857 footnote reference(s) with no body (first: ch-011: ['4'])
-- 2675 orphan footnote body(ies) (first: ch-011: ['2'])
+- 3855 footnote reference(s) with no body (first: ch-011: ['4'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
